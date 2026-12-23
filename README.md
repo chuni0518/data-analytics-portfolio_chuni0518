@@ -1,7 +1,7 @@
 # insurance-policyholder-churn-prediction
 Machine learning project for insurance policyholder churn prediction using Logistic Regression, Decision Tree and Random Forest, with SMOTE, hyperparameter tuning and model evaluation to support proactive customer retention.
 
-# Insurance Policyholder Churn Prediction Using Machine Learning
+## Insurance Policyholder Churn Prediction Using Machine Learning
 
 ## 1. Project Overview
 
