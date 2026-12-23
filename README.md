@@ -87,7 +87,6 @@ The model should be treated as a decision-support tool rather than a guarantee o
 
 ## 9. Project Deliverables
 
-- Python scripts and Jupyter Notebook.
 - Exploratory data analysis and visualisations.
 - Machine learning model development and tuning.
 - Model evaluation and comparison.
